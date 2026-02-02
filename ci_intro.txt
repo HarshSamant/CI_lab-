@@ -1,0 +1,5 @@
+Continuous Integration (CI) is a software development practice where developers
+frequently integrate their code into a shared repository.
+
+One benefit of CI is early detection of bugs and faster development cycles.
+
